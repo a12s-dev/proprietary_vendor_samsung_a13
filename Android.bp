@@ -5850,7 +5850,8 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 cc_prebuilt_binary {
-    name: "rild",
+    name: "rild_a13",
+    stem: "rild",
     owner: "samsung",
     target: {
         android_arm64: {
